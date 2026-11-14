@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -18,7 +19,6 @@
     }
 
     * { box-sizing: border-box; }
-
     html { scroll-behavior: smooth; }
 
     body {
@@ -215,6 +215,30 @@
       border-bottom: 1px solid var(--border);
     }
 
+    .project-visual {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      background: linear-gradient(135deg, #112a4d, #195b91);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .project-visual span {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 74px;
+      height: 74px;
+      border: 1px solid rgba(255,255,255,.3);
+      border-radius: 20px;
+      background: rgba(255,255,255,.12);
+      color: #ffffff;
+      font-size: 38px;
+    }
+
     .project-body { padding: 28px; }
 
     .project-label {
@@ -302,6 +326,12 @@
 
       .card { padding: 24px; }
       .project-card { padding: 0; }
+
+      .project-visual span {
+        width: 60px;
+        height: 60px;
+        font-size: 30px;
+      }
 
       section[id] { scroll-margin-top: 130px; }
     }
@@ -483,36 +513,31 @@
             </div>
           </a>
 
-<a class="card project-card" href="ml-vs-dl.html">
+          <a class="card project-card" href="ml-vs-dl.html">
+            <img
+              class="project-image"
+              src="machine-learning-deep-learning.png"
+              alt="Visualization of neural network layers and data processing"
+              loading="lazy">
 
- <div>
-<img
-  class="project-image"
-  src="machine-learning-deep-learning.png"
-  alt="Visualization of neural network layers and data processing"
->
+            <div class="project-body">
+              <div class="project-label">
+                Featured Project · 02
+              </div>
 
-  </div>
+              <h3>Machine Learning vs. Deep Learning</h3>
 
-  <div class="project-body">
-    <div class="project-label">
-      Featured Project · 02
-    </div>
+              <p>
+                A comparative case study exploring traditional
+                machine learning for house price prediction
+                and deep learning for image recognition.
+              </p>
 
-    <h3>Machine Learning vs. Deep Learning</h3>
-
-    <p>
-      A comparative case study exploring traditional
-      machine learning for house price prediction
-      and deep learning for image recognition.
-    </p>
-
-    <span class="project-link">
-      View Case Study ↗
-    </span>
-  </div>
-
-</a>
+              <span class="project-link">
+                View Case Study ↗
+              </span>
+            </div>
+          </a>
 
           <a class="card project-card" href="ai-structural-inspection.html">
             <img class="project-image"
@@ -521,17 +546,190 @@
                  loading="lazy">
 
             <div class="project-body">
-              <div class="project-label">Featured Project · 03</div>
+              <div class="project-label">
+                Featured Project · 03
+              </div>
+
               <h3>AI in Construction and Civil Engineering</h3>
+
               <p>
                 Research on AI-powered structural inspection, exploring
                 Percepto's Axion platform and potential applications
                 in civil engineering and concrete restoration.
               </p>
+
               <span class="project-link">View Case Study ↗</span>
             </div>
           </a>
 
+          <a class="card project-card" href="#artifact-04">
+            <div class="project-visual" aria-hidden="true">
+              <span>▦</span>
+              <span>⚖</span>
+              <span>◇</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-label">
+                Featured Project · 04
+              </div>
+
+              <h3>Data Quality, Bias, and Privacy in Machine Learning</h3>
+
+              <p>
+                A practical scenario analysis of data cleaning,
+                fairness in hiring models, and privacy-preserving
+                healthcare AI collaboration.
+              </p>
+
+              <span class="project-link">
+                View Case Study ↓
+              </span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="artifact-04">
+      <div class="container">
+        <div class="eyebrow">Featured Project · 04</div>
+        <h2 class="section-title">
+          Data Quality, Bias, and Privacy in Machine Learning
+        </h2>
+
+        <p class="section-intro">
+          Practical problem-solving across three real-world
+          machine learning scenarios.
+        </p>
+
+        <div class="card">
+          <h3>Project Overview</h3>
+          <p>
+            This artifact highlights my practical approach to
+            identifying and addressing real-world challenges
+            in machine learning. I worked through three scenarios
+            involving data quality, bias in AI-driven hiring
+            decisions, and data privacy and security in
+            healthcare applications.
+          </p>
+
+          <p>
+            Throughout these scenarios, I developed strategies
+            for cleaning and organizing datasets, identifying
+            potential biases, evaluating model reliability,
+            and protecting sensitive information. I also
+            explored federated learning as a method for
+            allowing organizations to collaborate while
+            keeping their original data within their own systems.
+          </p>
+
+          <h3>Scenario 1 — Data Quality and Cleaning</h3>
+          <p>
+            The first scenario involved preparing a dataset
+            of 800,000 customer reviews containing duplicate
+            records, inconsistent formatting, emojis, and
+            multiple languages.
+          </p>
+
+          <p>
+            My approach was to categorize the data quality
+            issues, identify confirmed duplicates, preserve
+            non-English reviews for appropriate processing,
+            and document the changes made during cleaning.
+            I also recognized the importance of keeping an
+            untouched copy of the original dataset and
+            considering how translation could affect meaning.
+          </p>
+
+          <h3>Scenario 2 — Bias and Model Reliability</h3>
+          <p>
+            The second scenario examined a resume-screening
+            model trained on ten years of hiring decisions
+            from one company and proposed for use in another
+            country at a much larger scale.
+          </p>
+
+          <p>
+            I identified potential historical hiring bias
+            and cultural differences between the two markets.
+            My proposed strategy included testing the model
+            on a smaller sample, comparing its decisions
+            with human evaluations, introducing controlled
+            deployment, and monitoring results over time.
+          </p>
+
+          <p>
+            When the model showed unfair rejection patterns
+            affecting graduates of local universities, I
+            recommended reporting the issue, examining
+            affected groups, and conducting further testing
+            rather than relying only on overall accuracy.
+          </p>
+
+          <h3>Scenario 3 — Privacy and Security</h3>
+          <p>
+            The third scenario involved two hospitals
+            collaborating on a diagnostic AI system while
+            protecting confidential patient records and
+            addressing differences in medical coding standards.
+          </p>
+
+          <p>
+            My proposed approach included keeping original
+            records within each hospital, aligning data
+            standards, establishing access permissions,
+            and evaluating performance at each hospital.
+            I also explored federated learning, access
+            controls, encryption, and monitoring as
+            important considerations for secure collaboration.
+          </p>
+
+          <h3>Skills Demonstrated</h3>
+          <div class="tags">
+            <span class="tag">Data Quality Assessment</span>
+            <span class="tag">Data Cleaning Strategy</span>
+            <span class="tag">Bias Identification</span>
+            <span class="tag">Model Evaluation</span>
+            <span class="tag">Privacy Awareness</span>
+            <span class="tag">Risk Assessment</span>
+            <span class="tag">Analytical Problem-Solving</span>
+          </div>
+
+          <h3>Professional Reflection</h3>
+          <p>
+            This practice strengthened my problem-solving
+            and decision-making skills by requiring me to
+            evaluate risks, consider different approaches,
+            and develop solutions.
+          </p>
+
+          <p>
+            I learned that data quality, fairness, and
+            privacy are closely connected to the reliability
+            of machine learning systems. I was especially
+            interested in privacy-preserving techniques
+            such as federated learning and how they can
+            support collaboration between organizations.
+          </p>
+
+          <p>
+            These principles can be applied across industries,
+            including construction management and structural
+            inspections, where data reliability, safety,
+            and responsible AI implementation are essential.
+          </p>
+
+          <h3>Scope and AI Assistance</h3>
+          <p>
+            This artifact documents scenario-based analysis
+            and proposed solutions. It does not represent
+            a deployed machine learning system or completed
+            technical implementation. AI was used as a
+            coaching and feedback tool to challenge my
+            reasoning and help organize the final presentation.
+          </p>
         </div>
       </div>
     </section>
