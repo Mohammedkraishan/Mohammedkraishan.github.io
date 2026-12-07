@@ -4,189 +4,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Mohammed Kraishan's portfolio in AI, data analytics, and construction engineering.">
+<meta name="description" content="Mohammed Kraishan's professional portfolio in AI, machine learning, data analytics, and civil engineering.">
 <title>Mohammed Kraishan | Data & AI Portfolio</title>
-<style>
-:root {
-  color-scheme: light dark;
-  --bg:#f5f5f7;
-  --surface:#fff;
-  --text:#1d1d1f;
-  --muted:#6e6e73;
-  --border:#d2d2d7;
-  --accent:#0071e3;
-}
-* { box-sizing:border-box; }
-html { scroll-behavior:smooth; }
-body {
-  margin:0;
-  background:var(--bg);
-  color:var(--text);
-  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
-  line-height:1.65;
-}
-a { color:var(--accent); }
-.container { width:min(100% - 40px,1120px); margin:auto; }
-.navbar {
-  position:sticky;
-  top:0;
-  z-index:100;
-  background:var(--surface);
-  border-bottom:1px solid var(--border);
-}
-.nav-inner {
-  min-height:64px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
-}
-.brand {
-  color:var(--text);
-  font-weight:700;
-  text-decoration:none;
-}
-.nav-links { display:flex; gap:24px; flex-wrap:wrap; }
-.nav-links a {
-  color:var(--muted);
-  text-decoration:none;
-  font-size:14px;
-}
-.nav-links a:hover { color:var(--accent); }
-.hero { text-align:center; padding:110px 0 100px; }
-.eyebrow {
-  color:var(--accent);
-  font-size:13px;
-  font-weight:650;
-  letter-spacing:.08em;
-  text-transform:uppercase;
-}
-h1 {
-  font-size:clamp(40px,7vw,76px);
-  line-height:1.08;
-  letter-spacing:-.04em;
-  margin:20px auto;
-}
-.hero p {
-  color:var(--muted);
-  font-size:clamp(17px,2vw,20px);
-  max-width:720px;
-  margin:0 auto 30px;
-}
-.button {
-  display:inline-flex;
-  padding:12px 24px;
-  border-radius:999px;
-  text-decoration:none;
-  font-weight:600;
-  margin:5px;
-}
-.button-primary { background:var(--accent); color:#fff; }
-.button-secondary { color:var(--text); border:1px solid var(--border); }
-.section { padding:75px 0; }
-.section-title {
-  font-size:clamp(32px,4vw,46px);
-  line-height:1.15;
-  letter-spacing:-.03em;
-  margin:0 0 18px;
-}
-.section-intro {
-  color:var(--muted);
-  max-width:760px;
-  margin:0 0 30px;
-}
-.card {
-  background:var(--surface);
-  border:1px solid var(--border);
-  border-radius:24px;
-  padding:32px;
-}
-.card p { color:var(--muted); }
-.skills-grid,.projects-grid {
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:24px;
-}
-.skill-card h3 { margin-top:0; }
-.tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; }
-.tag {
-  padding:7px 13px;
-  border:1px solid var(--border);
-  border-radius:999px;
-  background:var(--bg);
-  font-size:13px;
-}
-.project-card {
-  display:block;
-  padding:0;
-  overflow:hidden;
-  color:inherit;
-  text-decoration:none;
-  transition:transform .25s,box-shadow .25s;
-}
-.project-card:hover {
-  transform:translateY(-4px);
-  box-shadow:0 14px 36px rgba(0,0,0,.08);
-}
-.project-image {
-  display:block;
-  width:100%;
-  aspect-ratio:16/9;
-  object-fit:cover;
-  object-position:top;
-  border-bottom:1px solid var(--border);
-}
-.project-body { padding:28px; }
-.project-label {
-  color:var(--accent);
-  font-size:12px;
-  font-weight:650;
-  letter-spacing:.06em;
-  text-transform:uppercase;
-}
-.project-body h3 {
-  font-size:24px;
-  letter-spacing:-.02em;
-  margin:12px 0;
-}
-.project-link { color:var(--accent); font-size:14px; font-weight:600; }
-.case-card { margin-bottom:22px; padding:clamp(22px,4vw,40px); }
-.case-card h3 { margin-top:12px; }
-.education-list p { margin:12px 0; }
-.contact-links { display:flex; flex-wrap:wrap; gap:20px; }
-.contact-links a { text-decoration:none; font-weight:600; }
-footer { text-align:center; color:var(--muted); padding:35px 20px; font-size:13px; }
-section[id] { scroll-margin-top:85px; }
-:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
-@media(prefers-color-scheme:dark) {
-  :root {
-    --bg:#000;
-    --surface:#1c1c1e;
-    --text:#f5f5f7;
-    --muted:#a1a1a6;
-    --border:#38383a;
-    --accent:#2997ff;
-  }
-}
-@media(max-width:700px) {
-  .nav-inner { flex-direction:column; padding:14px 0; gap:12px; }
-  .nav-links { justify-content:center; gap:14px; }
-  .hero { padding:70px 0; }
-  .section { padding:48px 0; }
-  .skills-grid,.projects-grid { grid-template-columns:1fr; }
-  .card { padding:24px; }
-  .project-card { padding:0; }
-  .case-card { padding:24px; }
-  section[id] { scroll-margin-top:130px; }
-}
-@media(prefers-reduced-motion:reduce) {
-  html { scroll-behavior:auto; }
-  * { transition:none !important; }
-}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<!-- Navigation -->
 <nav class="navbar" aria-label="Main navigation">
   <div class="container nav-inner">
     <a class="brand" href="#home">Mohammed Kraishan</a>
@@ -201,54 +25,36 @@ section[id] { scroll-margin-top:85px; }
 </nav>
 
 <main>
+
+<!-- Homepage -->
 <header class="hero container" id="home">
   <div class="eyebrow">Data Analytics · Artificial Intelligence</div>
   <h1>Precision, Applied to Data.</h1>
-  <p>
-    Aspiring Data Analyst and AI graduate student with
-    experience in data quality assurance, engineering,
-    and analytical problem-solving.
-  </p>
+  <p>Aspiring Data Analyst and AI graduate student with experience in data quality assurance, engineering, and analytical problem-solving.</p>
   <a class="button button-primary" href="#projects">Explore Projects</a>
   <a class="button button-secondary" href="#about">About Me</a>
 </header>
 
+<!-- About -->
 <section class="section" id="about">
   <div class="container">
     <h2 class="section-title">About Me</h2>
     <div class="card">
-      <p>
-        I am a professional with experience in data quality
-        assurance, project engineering, and quality control,
-        currently pursuing a Master's degree in Artificial
-        Intelligence – Data Analytics at Indiana Wesleyan University.
-      </p>
-      <p>
-        My background includes data validation, data cleaning,
-        analytical problem-solving, and project coordination.
-        I am developing my skills in Python, SQL, and machine
-        learning while building practical projects that demonstrate
-        how data and AI can support better decision-making.
-      </p>
-      <p>
-        My goal is to begin my career in Data Analytics and AI,
-        applying my professional experience and growing technical
-        knowledge to solve real-world business challenges.
-      </p>
+      <p>I am a professional with experience in data quality assurance, project engineering, and quality control, currently pursuing a Master's degree in Artificial Intelligence – Data Analytics at Indiana Wesleyan University.</p>
+      <p>My background includes data validation, data cleaning, analytical problem-solving, and project coordination. I am developing my skills in Python, SQL, and machine learning while building practical projects that demonstrate how data and AI can support better decision-making.</p>
+      <p>My long-term ambition is to lead the development and integration of innovative AI solutions into businesses, particularly within civil engineering and construction. I aim to combine my engineering experience with AI expertise to improve efficiency, safety, and decision-making while promoting responsible technological advancement.</p>
     </div>
   </div>
 </section>
 
+<!-- Skills -->
 <section class="section" id="skills">
   <div class="container">
     <h2 class="section-title">Technical Skills</h2>
-    <p class="section-intro">
-      A combination of practical data quality experience,
-      technical learning, and AI application development.
-    </p>
+    <p class="section-intro">A combination of practical data quality experience, technical learning, and AI application development.</p>
     <div class="skills-grid">
       <div class="card skill-card">
-        <h3>Data Analytics & Quality</h3>
+        <h3>Data Analytics &amp; Quality</h3>
         <div class="tags">
           <span class="tag">Microsoft Excel</span>
           <span class="tag">Data Cleaning</span>
@@ -265,7 +71,7 @@ section[id] { scroll-margin-top:85px; }
         </div>
       </div>
       <div class="card skill-card">
-        <h3>AI & Machine Learning</h3>
+        <h3>AI &amp; Machine Learning</h3>
         <div class="tags">
           <span class="tag">AI-Assisted Development</span>
           <span class="tag">ML Fundamentals</span>
@@ -274,7 +80,7 @@ section[id] { scroll-margin-top:85px; }
         </div>
       </div>
       <div class="card skill-card">
-        <h3>Engineering & Project Skills</h3>
+        <h3>Engineering &amp; Project Skills</h3>
         <div class="tags">
           <span class="tag">Project Coordination</span>
           <span class="tag">Quality Control</span>
@@ -286,79 +92,66 @@ section[id] { scroll-margin-top:85px; }
   </div>
 </section>
 
+<!-- Featured Projects -->
 <section class="section" id="projects">
   <div class="container">
     <h2 class="section-title">Featured Projects</h2>
-    <p class="section-intro">
-      Selected work demonstrating practical AI applications
-      and analytical problem-solving.
-    </p>
+    <p class="section-intro">Selected work demonstrating practical AI applications, analytical problem-solving, responsible innovation, and professional development.</p>
+
     <div class="projects-grid">
 
+      <!-- Artifact 01 -->
       <a class="card project-card" href="construction-assistant.html">
-        <img class="project-image"
-             src="construction-digital-twin.png"
-             alt="Construction Project Assistant dashboard"
-             loading="lazy">
+        <img class="project-image" src="construction-digital-twin.png" alt="Construction Project Assistant dashboard" loading="lazy">
         <div class="project-body">
           <div class="project-label">Featured Project · 01</div>
           <h3>Construction Project Assistant</h3>
-          <p>
-            An AI-assisted application prototype for construction
-            inspection documentation, scheduling, and project tracking.
-          </p>
+          <p>An AI-assisted application prototype for construction inspection documentation, scheduling, and project tracking.</p>
           <span class="project-link">View Case Study ↗</span>
         </div>
       </a>
 
+      <!-- Artifact 02 -->
       <a class="card project-card" href="ml-vs-dl.html">
-        <img class="project-image"
-             src="machine-learning-deep-learning.png"
-             alt="Neural networks and data processing visualization"
-             loading="lazy">
+        <img class="project-image" src="machine-learning-deep-learning.png" alt="Neural networks and data processing visualization" loading="lazy">
         <div class="project-body">
           <div class="project-label">Featured Project · 02</div>
           <h3>Machine Learning vs. Deep Learning</h3>
-          <p>
-            A comparative case study exploring traditional machine
-            learning for house price prediction and deep learning
-            for image recognition.
-          </p>
+          <p>A comparative case study exploring traditional machine learning for house price prediction and deep learning for image recognition.</p>
           <span class="project-link">View Case Study ↗</span>
         </div>
       </a>
 
+      <!-- Artifact 03 -->
       <a class="card project-card" href="ai-structural-inspection.html">
-        <img class="project-image"
-             src="ai-structural-inspection.png"
-             alt="AI-powered building inspection illustration"
-             loading="lazy">
+        <img class="project-image" src="ai-structural-inspection.png" alt="AI-powered building inspection illustration" loading="lazy">
         <div class="project-body">
           <div class="project-label">Featured Project · 03</div>
           <h3>AI in Construction and Civil Engineering</h3>
-          <p>
-            Research on AI-powered structural inspection,
-            exploring Percepto's Axion platform and potential
-            applications in civil engineering and concrete restoration.
-          </p>
+          <p>Research on AI-powered structural inspection, exploring Percepto's Axion platform and potential applications in civil engineering and concrete restoration.</p>
           <span class="project-link">View Case Study ↗</span>
         </div>
       </a>
 
+      <!-- Artifact 04 -->
       <a class="card project-card" href="#artifact-04">
-        <img class="project-image"
-             src="Construction AI Data Analytics.png"
-             alt="Construction AI data quality, bias, privacy, and analytics workflow"
-             loading="lazy">
+        <img class="project-image" src="Construction AI Data Analytics.png" alt="Construction AI data quality, bias, privacy, and analytics workflow" loading="lazy">
         <div class="project-body">
           <div class="project-label">Featured Project · 04</div>
           <h3>Data Quality, Bias, and Privacy in Construction AI</h3>
-          <p>
-            Three construction-focused case studies exploring
-            inspection data cleaning, model reliability, and
-            secure collaboration between engineering firms.
-          </p>
+          <p>Three construction-focused case studies exploring inspection data cleaning, model reliability, and secure collaboration between engineering firms.</p>
           <span class="project-link">View Case Study ↗</span>
+        </div>
+      </a>
+
+      <!-- Artifact 05 -->
+      <a class="card project-card" href="#artifact-05">
+        <img class="project-image" src="ai-leadership-roadmap.png" alt="AI leadership and professional development roadmap from civil engineering to artificial intelligence" loading="lazy">
+        <div class="project-body">
+          <div class="project-label">Featured Project · 05</div>
+          <h3>AI/ML Leadership &amp; Professional Development Roadmap</h3>
+          <p>A personal leadership framework combining self-assessment, technical development, professional ethics, and measurable career objectives into a structured five-year roadmap.</p>
+          <span class="project-link">View Development Roadmap ↗</span>
         </div>
       </a>
 
@@ -366,182 +159,354 @@ section[id] { scroll-margin-top:85px; }
   </div>
 </section>
 
+<!-- Artifact 04: Complete Content -->
 <section class="section" id="artifact-04">
   <div class="container">
     <div class="eyebrow">Portfolio Artifact · 04 / Responsible AI</div>
-    <h2 class="section-title">
-      Data Quality, Bias, and Privacy in Construction AI
-    </h2>
-    <p class="section-intro">
-      A construction-focused adaptation of three AI-guided
-      problem-solving scenarios. The goal is to apply core
-      machine learning principles to practical engineering decisions.
-    </p>
+    <h2 class="section-title">Data Quality, Bias, and Privacy in Construction AI</h2>
+    <p class="section-intro">A construction-focused adaptation of three AI-guided problem-solving scenarios. The goal is to apply core machine learning principles to practical engineering decisions.</p>
 
     <div class="card case-card">
       <h3>Project Overview</h3>
-      <p>
-        Reliable AI in construction depends on more than accurate
-        predictions. Inspection records must be consistent, models
-        must be evaluated across different building conditions,
-        and project information must remain secure.
-        These three hypothetical scenarios examine how to address
-        those challenges.
-      </p>
-      <p>
-        These are adapted case studies based on an AI-guided
-        learning exercise, not actual construction projects
-        or deployed machine learning systems.
-      </p>
+      <p>Reliable AI in construction depends on more than accurate predictions. Inspection records must be consistent, models must be evaluated across different building conditions, and project information must remain secure. These three hypothetical scenarios examine how to address those challenges.</p>
+      <p>These are adapted case studies based on an AI-guided learning exercise, not actual construction projects or deployed machine learning systems.</p>
     </div>
 
     <div class="card case-card">
       <div class="eyebrow">Scenario 01 · Data Quality</div>
       <h3>Cleaning Concrete Restoration Inspection Records</h3>
-      <p>
-        <strong>Challenge:</strong>
-        A company combines thousands of inspection notes from
-        different projects. Some records are duplicated,
-        deterioration types are described inconsistently,
-        and measurements or locations are missing.
-      </p>
-      <p>
-        <strong>Approach:</strong>
-        Preserve the original records, standardize terminology
-        and units, flag incomplete entries for verification,
-        and remove only confirmed duplicates. Keep a documented
-        log of changes and compare record counts before and
-        after cleaning.
-      </p>
-      <p>
-        <strong>AI/ML principle:</strong>
-        Data quality and traceability are essential before
-        training a model to classify defects or estimate
-        repair quantities.
-      </p>
+      <p><strong>Challenge:</strong> A company combines thousands of inspection notes from different projects. Some records are duplicated, deterioration types are described inconsistently, and measurements or locations are missing.</p>
+      <p><strong>Approach:</strong> Preserve the original records, standardize terminology and units, flag incomplete entries for verification, and remove only confirmed duplicates. Keep a documented log of changes and compare record counts before and after cleaning.</p>
+      <p><strong>AI/ML principle:</strong> Data quality and traceability are essential before training a model to classify defects or estimate repair quantities.</p>
     </div>
 
     <div class="card case-card">
-      <div class="eyebrow">Scenario 02 · Bias & Model Reliability</div>
-      <h3>
-        Testing a Deterioration Model Across Different
-        Building Conditions
-      </h3>
-      <p>
-        <strong>Challenge:</strong>
-        An AI model trained on concrete deterioration
-        observations from Florida is proposed for use on
-        buildings in other regions. Different climates,
-        construction methods, and maintenance histories
-        could affect its performance.
-      </p>
-      <p>
-        <strong>Approach:</strong>
-        Test the model on a small, locally reviewed sample
-        before scaling. Compare its predictions with qualified
-        engineers' assessments, examine error rates across
-        building types and conditions, and monitor performance
-        after deployment. Escalate unreliable predictions
-        for human review.
-      </p>
-      <p>
-        <strong>AI/ML principle:</strong>
-        Distribution shift and unrepresentative training data
-        can create systematic errors even when overall model
-        accuracy appears strong.
-      </p>
+      <div class="eyebrow">Scenario 02 · Bias &amp; Model Reliability</div>
+      <h3>Testing a Deterioration Model Across Different Building Conditions</h3>
+      <p><strong>Challenge:</strong> An AI model trained on concrete deterioration observations from Florida is proposed for use on buildings in other regions. Different climates, construction methods, and maintenance histories could affect its performance.</p>
+      <p><strong>Approach:</strong> Test the model on a small, locally reviewed sample before scaling. Compare its predictions with qualified engineers' assessments, examine error rates across building types and conditions, and monitor performance after deployment. Escalate unreliable predictions for human review.</p>
+      <p><strong>AI/ML principle:</strong> Distribution shift and unrepresentative training data can create systematic errors even when overall model accuracy appears strong.</p>
     </div>
 
     <div class="card case-card">
-      <div class="eyebrow">Scenario 03 · Privacy & Security</div>
-      <h3>
-        Collaborating on AI Without Exposing
-        Confidential Project Data
-      </h3>
-      <p>
-        <strong>Challenge:</strong>
-        Two engineering firms want to improve an AI-assisted
-        inspection system using their combined experience,
-        but their records contain confidential client,
-        building, and project information and use different
-        classification systems.
-      </p>
-      <p>
-        <strong>Approach:</strong>
-        Establish shared data definitions and governance rules,
-        restrict access, encrypt sensitive information, and
-        keep raw records within each firm's environment where
-        feasible. Explore federated learning as one possible
-        collaboration method, while recognizing that model
-        updates may still disclose information without
-        additional safeguards.
-      </p>
-      <p>
-        <strong>AI/ML principle:</strong>
-        Privacy-preserving collaboration requires both
-        technical protections and clear organizational
-        responsibilities.
-      </p>
+      <div class="eyebrow">Scenario 03 · Privacy &amp; Security</div>
+      <h3>Collaborating on AI Without Exposing Confidential Project Data</h3>
+      <p><strong>Challenge:</strong> Two engineering firms want to improve an AI-assisted inspection system using their combined experience, but their records contain confidential client, building, and project information and use different classification systems.</p>
+      <p><strong>Approach:</strong> Establish shared data definitions and governance rules, restrict access, encrypt sensitive information, and keep raw records within each firm's environment where feasible. Explore federated learning as one possible collaboration method, while recognizing that model updates may still disclose information without additional safeguards.</p>
+      <p><strong>AI/ML principle:</strong> Privacy-preserving collaboration requires both technical protections and clear organizational responsibilities.</p>
     </div>
 
     <div class="card case-card">
-      <h3>Skills Demonstrated & Reflection</h3>
-      <p>
-        These scenarios demonstrate structured problem-solving
-        in data preparation, model evaluation, distribution shift,
-        privacy, and risk management. My engineering experience
-        helps me connect these AI concepts to inspection workflows
-        and construction decisions.
-      </p>
-      <p>
-        <strong>Method and scope:</strong>
-        I developed and refined scenario responses with AI feedback.
-        The construction situations are illustrative adaptations.
-        No confidential project records were accessed, no model
-        was trained, and no AI system was deployed for these examples.
-      </p>
+      <h3>Skills Demonstrated &amp; Reflection</h3>
+      <p>These scenarios demonstrate structured problem-solving in data preparation, model evaluation, distribution shift, privacy, and risk management. My engineering experience helps me connect these AI concepts to inspection workflows and construction decisions.</p>
+      <p><strong>Method and scope:</strong> I developed and refined scenario responses with AI feedback. The construction situations are illustrative adaptations. No confidential project records were accessed, no model was trained, and no AI system was deployed for these examples.</p>
     </div>
   </div>
 </section>
 
+<!-- Artifact 05: Leadership Framework -->
+<section class="section" id="artifact-05">
+  <div class="container">
+    <div class="eyebrow">Portfolio Artifact · 05 / Professional Development</div>
+    <h2 class="section-title">AI/ML Leadership &amp; Professional Development Roadmap</h2>
+    <p class="section-intro">A personal framework for transitioning from civil engineering into artificial intelligence, developing technical competencies, and preparing to lead responsible AI innovation.</p>
+
+    <!-- Background -->
+    <div class="card case-card">
+      <div class="eyebrow">01 / Background &amp; Learning</div>
+      <h3>My Professional Journey</h3>
+      <p>My background in civil engineering and project management has helped me develop analytical thinking, problem-solving, stakeholder communication, and professional accountability.</p>
+      <p>Before starting my graduate studies in artificial intelligence, I had limited knowledge of algorithms, their functions, different types of machine learning, and how models were trained and tested.</p>
+      <p>Throughout my coursework, I developed a better understanding of these concepts and their applications. I also learned that AI integration involves both technical challenges and helping people adapt to organizational change.</p>
+      <p>This framework translates my academic learning, engineering experience, strengths, and areas for improvement into a practical professional development plan.</p>
+      <div class="tags">
+        <span class="tag">AIML-500</span>
+        <span class="tag">Leadership Framework</span>
+        <span class="tag">Professional Growth</span>
+        <span class="tag">December 2026</span>
+      </div>
+    </div>
+
+    <!-- Mission -->
+    <div class="card case-card mission-card">
+      <div class="eyebrow">02 / Mission Statement</div>
+      <h3>My Professional Purpose</h3>
+      <p class="mission-statement">My mission is to lead the development and integration of innovative AI and machine learning solutions into businesses, particularly within the civil engineering and construction industries. I aim to combine my engineering experience with AI expertise to improve efficiency, safety, decision-making, and problem-solving while promoting ethical and responsible technological advancement.</p>
+    </div>
+
+    <!-- Self-assessment -->
+    <div class="card case-card">
+      <div class="eyebrow">03 / Self-Assessment</div>
+      <h3>Understanding My Starting Point</h3>
+      <p>My initial course self-assessments helped me recognize existing strengths and identify priorities for professional development.</p>
+      <p>The following results represent selected initial self-assessment scores, not externally certified competencies or current performance measurements.</p>
+    </div>
+
+    <div class="assessment-grid">
+      <div class="card assessment-panel">
+        <h3>Change Management</h3>
+        <h4>Initial Strengths</h4>
+        <div id="change-strengths"></div>
+        <h4>Development Priorities</h4>
+        <div id="change-priorities"></div>
+      </div>
+      <div class="card assessment-panel">
+        <h3>AI/ML Integration Leadership</h3>
+        <h4>Initial Strengths</h4>
+        <div id="ai-strengths"></div>
+        <h4>Development Priorities</h4>
+        <div id="ai-priorities"></div>
+      </div>
+    </div>
+
+    <div class="card case-card">
+      <h3>What the Assessment Means</h3>
+      <p>My engineering experience provides a foundation in problem-solving, stakeholder communication, and professional responsibility. However, leading AI implementation requires additional knowledge in machine learning development, organizational change, and technology adoption.</p>
+      <p>I intend to build on my existing strengths while addressing these priorities through education, practical experience, and professional mentorship.</p>
+      <p class="assessment-note">Assessment basis: selected initial course self-assessment results from October 2026. No updated assessment score or measured improvement is claimed.</p>
+    </div>
+
+    <!-- Core values -->
+    <div class="card case-card">
+      <div class="eyebrow">04 / Core Values</div>
+      <h3>Principles That Guide My Work</h3>
+      <div class="values-grid">
+        <div class="value-card"><h4>Integrity</h4><p>Maintain professional and ethical standards regardless of financial interests or external pressure.</p></div>
+        <div class="value-card"><h4>Human Safety</h4><p>Prioritize human life and well-being over technological advancement and commercial interests.</p></div>
+        <div class="value-card"><h4>Innovation</h4><p>Develop innovative AI solutions that address meaningful engineering and business challenges.</p></div>
+        <div class="value-card"><h4>Continuous Learning</h4><p>Treat technical and professional development as an ongoing responsibility.</p></div>
+        <div class="value-card"><h4>Adaptability</h4><p>Remain flexible and reconsider decisions when new information becomes available.</p></div>
+        <div class="value-card"><h4>Collaboration</h4><p>Listen to others, consider different perspectives, and encourage knowledge sharing.</p></div>
+        <div class="value-card"><h4>Personal Accountability</h4><p>Take responsibility for decisions, actions, and their consequences.</p></div>
+        <div class="value-card"><h4>Proactive Leadership</h4><p>Anticipate potential problems and prepare preventive solutions.</p></div>
+      </div>
+    </div>
+
+    <!-- Roadmap -->
+    <div class="card case-card">
+      <div class="eyebrow">05 / Career Roadmap</div>
+      <h3>My Five-Year Development Plan</h3>
+      <p>These objectives are planned milestones rather than completed achievements.</p>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="eyebrow">Phase 01 · First Year</div>
+          <h3>Build a Strong Technical Foundation</h3>
+          <ul>
+            <li>Practice Python programming at least five hours per week.</li>
+            <li>Complete two practical programming projects.</li>
+            <li>Develop, train, test, and evaluate three machine learning models.</li>
+            <li>Establish a professional mentoring relationship.</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item">
+          <div class="eyebrow">Phase 02 · Years One to Three</div>
+          <h3>Apply AI to Real-World Problems</h3>
+          <ul>
+            <li>Complete a professional course in change management or AI integration within two years.</li>
+            <li>Complete my Master's degree in Artificial Intelligence.</li>
+            <li>Develop two AI prototypes addressing engineering or construction challenges.</li>
+            <li>Participate in at least one professional AI/ML implementation project.</li>
+            <li>Collaborate with professionals from technical and business disciplines.</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item">
+          <div class="eyebrow">Phase 03 · Years Three to Five</div>
+          <h3>Lead Responsible AI Innovation</h3>
+          <ul>
+            <li>Lead at least one AI development or integration initiative.</li>
+            <li>Promote evidence-based decision-making and responsible AI development.</li>
+            <li>Support employee training and organizational change.</li>
+            <li>Prioritize safety, validation, and human oversight.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="milestone-grid">
+        <div class="milestone"><span class="milestone-number">5h</span><span class="milestone-label">Weekly Python Practice</span></div>
+        <div class="milestone"><span class="milestone-number">3</span><span class="milestone-label">ML Models Within One Year</span></div>
+        <div class="milestone"><span class="milestone-number">2</span><span class="milestone-label">Engineering AI Prototypes</span></div>
+        <div class="milestone"><span class="milestone-number">1</span><span class="milestone-label">AI Initiative Led Within Five Years</span></div>
+      </div>
+    </div>
+
+    <!-- Change leadership -->
+    <div class="card case-card">
+      <div class="eyebrow">06 / Change Leadership</div>
+      <h3>My Approach to AI Integration</h3>
+      <p>Introducing AI into a traditional organization involves more than installing technology. Employees need training, time, and support to adapt. My approach is to provide a structured transition period rather than expect immediate adoption.</p>
+
+      <details open>
+        <summary>1. Understand Organizational Needs</summary>
+        <p>Identify business problems, evaluate workflows, and understand employee concerns before selecting or developing AI solutions.</p>
+      </details>
+      <details>
+        <summary>2. Provide Employee Training</summary>
+        <p>Help employees understand AI capabilities, limitations, responsibilities, and practical applications.</p>
+      </details>
+      <details>
+        <summary>3. Allow a Transition Period</summary>
+        <p>Introduce technology gradually and provide sufficient time for employees to adapt to new working methods.</p>
+      </details>
+      <details>
+        <summary>4. Validate Safety and Performance</summary>
+        <p>Test systems under representative conditions, resolve significant failures, and maintain appropriate human oversight before expanding deployment.</p>
+      </details>
+      <details>
+        <summary>5. Collect Feedback and Improve</summary>
+        <p>Encourage employees and stakeholders to identify challenges and contribute to continuous improvement.</p>
+      </details>
+    </div>
+
+    <!-- Future applications -->
+    <div class="card case-card">
+      <div class="eyebrow">07 / Innovation Opportunities</div>
+      <h3>Where I Want to Apply AI</h3>
+      <div class="values-grid">
+        <div class="value-card"><h4>Structural Inspection</h4><p>Explore computer vision and machine learning for identifying structural defects and deterioration.</p></div>
+        <div class="value-card"><h4>Construction Safety</h4><p>Investigate AI-assisted methods for identifying hazardous conditions and reducing preventable risks.</p></div>
+        <div class="value-card"><h4>Project Management</h4><p>Explore predictive analytics for scheduling, resource allocation, and project risk assessment.</p></div>
+        <div class="value-card"><h4>Quality Assurance</h4><p>Improve inspection data quality, consistency, and engineering decision support.</p></div>
+      </div>
+      <p class="assessment-note">These are future development interests, not claims of completed or deployed systems.</p>
+    </div>
+
+    <!-- Evaluation -->
+    <div class="card case-card">
+      <div class="eyebrow">08 / Continuous Improvement</div>
+      <h3>Evaluation &amp; Adaptation</h3>
+      <p>This framework is a living document that will evolve as my technical knowledge and professional experience develop.</p>
+      <div class="table-wrap">
+        <table class="review-table">
+          <thead>
+            <tr><th scope="col">Frequency</th><th scope="col">Evaluation Activity</th><th scope="col">Evidence</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Weekly</strong></td><td>Review technical learning.</td><td>Study hours and exercises.</td></tr>
+            <tr><td><strong>Monthly</strong></td><td>Evaluate objective progress.</td><td>Milestones and obstacles.</td></tr>
+            <tr><td><strong>Quarterly</strong></td><td>Request professional feedback.</td><td>Mentor, instructor, and colleague feedback.</td></tr>
+            <tr><td><strong>Every Six Months</strong></td><td>Repeat leadership self-assessments.</td><td>Comparison with initial results.</td></tr>
+            <tr><td><strong>Annually</strong></td><td>Review the entire roadmap.</td><td>Updated objectives and priorities.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>If an objective is not achieved, I will investigate the reasons, seek guidance when necessary, and adjust my learning methods or deadlines. Progress should be demonstrated through evidence rather than assumptions.</p>
+    </div>
+
+    <!-- Reflection -->
+    <div class="card case-card">
+      <div class="eyebrow">09 / Personal Reflection</div>
+      <h3>Building Beyond Technical Knowledge</h3>
+      <p>Transitioning from civil engineering into artificial intelligence requires courage, commitment, and a willingness to develop new skills. My engineering experience has taught me to anticipate risks, consider different possibilities, and accept responsibility for professional decisions.</p>
+      <p>My academic experience has helped me recognize that successful AI development requires reliable data, appropriate testing, responsible decision-making, and effective human oversight.</p>
+      <p>I believe effective leaders should remain flexible, listen to others, and encourage people to step outside their comfort zones. Above all, protecting human life must take priority over financial interests and technological advancement.</p>
+      <p>My objective is to become an AI professional who combines technical expertise with engineering judgment, ethical responsibility, and meaningful innovation.</p>
+      <h3>Competencies Demonstrated</h3>
+      <div class="tags">
+        <span class="tag">Critical Self-Assessment</span>
+        <span class="tag">Strategic Planning</span>
+        <span class="tag">Change Leadership</span>
+        <span class="tag">Ethical Decision-Making</span>
+        <span class="tag">Professional Accountability</span>
+        <span class="tag">Continuous Improvement</span>
+        <span class="tag">AI Integration Planning</span>
+      </div>
+      <p class="assessment-note">Adapted from my Personal AI/ML Leadership Framework developed in AIML-500 at Indiana Wesleyan University. Generative AI assisted with organization, presentation, and refinement. The experiences, ambitions, and guiding principles reflect my personal perspectives.</p>
+      <a class="button button-secondary" href="#projects">Return to All Projects</a>
+    </div>
+  </div>
+</section>
+
+<!-- Education -->
 <section class="section" id="education">
   <div class="container">
     <h2 class="section-title">Education</h2>
     <div class="card education-list">
-      <h3>
-        Master of Science in Artificial Intelligence – Data Analytics
-      </h3>
+      <h3>Master of Science in Artificial Intelligence – Data Analytics</h3>
       <p>Indiana Wesleyan University · Expected April 2028</p>
-
       <h3>Certificate in Construction Management Technology</h3>
       <p>Houston Community College · May 2025</p>
-
       <h3>Bachelor of Science in Civil Engineering</h3>
       <p>Girne American University · August 2019</p>
     </div>
   </div>
 </section>
 
+<!-- Contact -->
 <section class="section" id="contact">
   <div class="container">
     <h2 class="section-title">Contact</h2>
     <div class="card">
       <p>Connect with me through GitHub, LinkedIn, or email.</p>
       <div class="contact-links">
-        <a href="https://github.com/Mohammedkraishan"
-           target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        <a href="https://www.linkedin.com/in/mohammedkraishan"
-           target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="https://github.com/Mohammedkraishan" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/mohammedkraishan" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
         <a href="mailto:MohammedKraishan@gmail.com">Email ↗</a>
       </div>
     </div>
   </div>
 </section>
+
 </main>
 
-<footer>
-  © 2026 Mohammed Kraishan. Professional Portfolio.
-</footer>
+<footer>© 2026 Mohammed Kraishan. Professional Portfolio.</footer>
+
+<!-- Reusable self-assessment chart generator -->
+<script>
+const assessments = [
+  {
+    id: "change-strengths",
+    development: false,
+    scores: [
+      ["Problem-Solving", 24, 25],
+      ["Stakeholder Engagement", 19, 20],
+      ["Emotional Intelligence", 19, 20]
+    ]
+  },
+  {
+    id: "change-priorities",
+    development: true,
+    scores: [
+      ["Flexibility & Adaptability", 18, 25],
+      ["Project Management", 12, 20],
+      ["Change Management Knowledge", 3, 15]
+    ]
+  },
+  {
+    id: "ai-strengths",
+    development: false,
+    scores: [
+      ["Ethical & Responsible AI", 17, 20],
+      ["Technical Understanding", 16, 20],
+      ["Stakeholder Communication", 16, 20]
+    ]
+  },
+  {
+    id: "ai-priorities",
+    development: true,
+    scores: [
+      ["Continuous Improvement", 12, 20],
+      ["AI/ML Adoption Strategies", 12, 20],
+      ["AI/ML Project Management", 10, 20]
+    ]
+  }
+];
+
+assessments.forEach(group => {
+  document.getElementById(group.id).innerHTML = group.scores.map(([name, score, total]) => `
+    <div class="assessment-item">
+      <div class="assessment-label">
+        <span>${name}</span><strong>${score}/${total}</strong>
+      </div>
+      <div class="progress-track" role="meter" aria-label="${name}" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${score}">
+        <div class="progress-fill ${group.development ? "development" : ""}" style="width:${score / total * 100}%"></div>
+      </div>
+    </div>
+  `).join("");
+});
+</script>
 
 </body>
 </html>
