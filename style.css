@@ -1,0 +1,159 @@
+
+/* Global design */
+:root {
+  color-scheme:light dark;
+  --bg:#f5f5f7;
+  --surface:#fff;
+  --text:#1d1d1f;
+  --muted:#6e6e73;
+  --border:#d2d2d7;
+  --accent:#0071e3;
+  --green:#28865d;
+  --orange:#c78324;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.65}
+a{color:var(--accent)}
+.container{width:min(100% - 40px,1120px);margin:auto}
+
+/* Navigation */
+.navbar{position:sticky;top:0;z-index:100;background:var(--surface);border-bottom:1px solid var(--border)}
+.nav-inner{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{color:var(--text);font-weight:700;text-decoration:none}
+.nav-links{display:flex;gap:24px;flex-wrap:wrap}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:14px}
+.nav-links a:hover{color:var(--accent)}
+
+/* Hero and headings */
+.hero{text-align:center;padding:110px 0 100px}
+.eyebrow{color:var(--accent);font-size:13px;font-weight:650;letter-spacing:.08em;text-transform:uppercase}
+h1{font-size:clamp(40px,7vw,76px);line-height:1.08;letter-spacing:-.04em;margin:20px auto}
+.hero p{color:var(--muted);font-size:clamp(17px,2vw,20px);max-width:760px;margin:0 auto 30px}
+.section{padding:75px 0}
+.section-title{font-size:clamp(32px,4vw,46px);line-height:1.15;letter-spacing:-.03em;margin:0 0 18px}
+.section-intro{color:var(--muted);max-width:800px;margin:0 0 30px}
+section[id]{scroll-margin-top:85px}
+
+/* Buttons */
+.button{display:inline-flex;padding:12px 24px;border-radius:999px;text-decoration:none;font-weight:600;margin:5px}
+.button-primary{background:var(--accent);color:#fff}
+.button-secondary{color:var(--text);border:1px solid var(--border)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* Cards and grids */
+.card{background:var(--surface);border:1px solid var(--border);border-radius:24px;padding:32px}
+.card p{color:var(--muted)}
+.skills-grid,.projects-grid,.assessment-grid,.values-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.skill-card h3{margin-top:0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tag{padding:7px 13px;border:1px solid var(--border);border-radius:999px;background:var(--bg);font-size:13px}
+
+/* Project cards */
+.project-card{display:block;padding:0;overflow:hidden;color:inherit;text-decoration:none;transition:transform .25s,box-shadow .25s}
+.project-card:hover{transform:translateY(-4px);box-shadow:0 14px 36px rgba(0,0,0,.08)}
+.project-image{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;border-bottom:1px solid var(--border)}
+.project-body{padding:28px}
+.project-label{color:var(--accent);font-size:12px;font-weight:650;letter-spacing:.06em;text-transform:uppercase}
+.project-body h3{font-size:24px;letter-spacing:-.02em;margin:12px 0}
+.project-link{color:var(--accent);font-size:14px;font-weight:600}
+.case-card{margin-bottom:22px;padding:clamp(22px,4vw,40px)}
+.case-card h3{margin-top:12px}
+.featured-wide{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
+.featured-wide .project-body{display:flex;flex-direction:column;justify-content:center}
+
+/* Leadership roadmap cover */
+.roadmap-cover{background:linear-gradient(145deg,#081b36,#123c69,#176c91);color:#fff;min-height:300px;padding:35px;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.cover-label{color:#b5ddff;font-size:12px;text-transform:uppercase;letter-spacing:.12em;font-weight:600}
+.roadmap-cover h3{font-size:clamp(28px,4vw,42px);line-height:1.15;letter-spacing:-.035em;margin:15px 0}
+.roadmap-cover p{color:#cbdff0;font-size:15px;margin:0 0 25px}
+.cover-timeline{display:flex;justify-content:space-between;gap:12px}
+.cover-step{flex:1;border-top:3px solid #77c9ff;padding-top:12px}
+.cover-step strong{display:block;font-size:19px}
+.cover-step span{font-size:12px;color:#b5ddff}
+
+/* Self-assessment charts */
+.assessment-grid{margin-bottom:24px}
+.assessment-panel h3{margin-top:0}
+.assessment-panel h4{margin-bottom:16px;font-size:14px;color:var(--muted)}
+.assessment-item{margin-bottom:20px}
+.assessment-label{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px;margin-bottom:7px}
+.assessment-label strong{white-space:nowrap;font-variant-numeric:tabular-nums}
+.progress-track{height:8px;border-radius:999px;background:var(--bg);overflow:hidden}
+.progress-fill{height:100%;border-radius:999px;background:var(--green)}
+.progress-fill.development{background:var(--orange)}
+.assessment-note{font-size:13px;color:var(--muted);margin-top:18px}
+
+/* Mission and core values */
+.value-card{padding:22px;border:1px solid var(--border);border-radius:18px;background:var(--bg)}
+.value-card h4{margin:0 0 8px;font-size:17px}
+.value-card p{margin:0;font-size:14px}
+.mission-card{background:var(--surface);border-left:4px solid var(--accent)}
+.mission-statement{font-size:clamp(19px,2.5vw,25px);line-height:1.65;letter-spacing:-.02em}
+.mission-card .mission-statement{color:var(--text)}
+
+/* Career timeline */
+.timeline{position:relative;margin-top:30px;padding-left:30px}
+.timeline::before{content:"";position:absolute;left:7px;top:10px;bottom:15px;width:2px;background:var(--border)}
+.timeline-item{position:relative;padding:0 0 30px 12px}
+.timeline-item:last-child{padding-bottom:0}
+.timeline-item::before{content:"";position:absolute;left:-29px;top:7px;height:14px;width:14px;border-radius:50%;background:var(--accent);border:3px solid var(--surface);box-shadow:0 0 0 1px var(--accent)}
+.timeline-item h3{margin:6px 0 10px}
+.timeline-item ul{padding-left:20px;color:var(--muted)}
+.timeline-item li{margin-bottom:8px}
+
+/* Development milestones */
+.milestone-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:25px}
+.milestone{background:var(--bg);border:1px solid var(--border);border-radius:18px;padding:20px 12px;text-align:center}
+.milestone-number{display:block;font-size:32px;font-weight:700;color:var(--accent);letter-spacing:-.04em}
+.milestone-label{display:block;font-size:13px;color:var(--muted)}
+
+/* Evaluation tables */
+.table-wrap{width:100%;overflow-x:auto}
+.review-table{width:100%;border-collapse:collapse;margin-top:16px;font-size:14px}
+.review-table th,.review-table td{padding:15px 12px;text-align:left;border-bottom:1px solid var(--border);vertical-align:top}
+.review-table th{font-weight:650;color:var(--text);background:var(--bg)}
+.review-table td{color:var(--muted)}
+.review-table tbody tr:last-child td{border-bottom:0}
+
+/* Interactive expandable sections */
+details{border-bottom:1px solid var(--border);padding:16px 0}
+details:last-child{border-bottom:none}
+summary{cursor:pointer;font-weight:600;color:var(--text)}
+details p{margin-bottom:0}
+
+/* Education and contact */
+.education-list p{margin:12px 0}
+.contact-links{display:flex;flex-wrap:wrap;gap:20px}
+.contact-links a{text-decoration:none;font-weight:600}
+footer{text-align:center;color:var(--muted);padding:35px 20px;font-size:13px}
+
+/* Dark mode */
+@media(prefers-color-scheme:dark){
+  :root{
+    --bg:#000;--surface:#1c1c1e;--text:#f5f5f7;
+    --muted:#a1a1a6;--border:#38383a;--accent:#2997ff;
+    --green:#45b985;--orange:#e0a548;
+  }
+}
+
+/* Mobile responsiveness */
+@media(max-width:700px){
+  .nav-inner{flex-direction:column;padding:14px 0;gap:12px}
+  .nav-links{justify-content:center;gap:14px}
+  .hero{padding:70px 0}
+  .section{padding:48px 0}
+  .skills-grid,.projects-grid,.assessment-grid,.values-grid,.featured-wide{grid-template-columns:1fr}
+  .milestone-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .card,.case-card{padding:24px}
+  .project-card{padding:0}
+  .roadmap-cover{padding:28px;min-height:280px}
+  section[id]{scroll-margin-top:130px}
+}
+
+/* Accessibility */
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
